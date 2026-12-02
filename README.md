@@ -1,6 +1,7 @@
 # Open Restaurant Feed Specification (ORFS)
 **Version:** 1.2  
 **Last Updated:** 2025-03-28
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 ![image](https://github.com/user-attachments/assets/a3aab2de-31af-4bc3-947a-2b3548ac6aac)
 
 ![image](https://github.com/user-attachments/assets/8e122b35-44f6-42de-9f2c-452917820194)
